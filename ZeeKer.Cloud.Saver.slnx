@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ZeeKer.Cloud.Saver.Core/ZeeKer.Cloud.Saver.Core.csproj" />
+  <Project Path="ZeeKer.Cloud.Saver/ZeeKer.Cloud.Saver.csproj" />
+</Solution>
