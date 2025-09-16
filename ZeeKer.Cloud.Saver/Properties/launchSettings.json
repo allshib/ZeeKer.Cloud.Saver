@@ -2,7 +2,7 @@
   "profiles": {
     "ZeeKer.Cloud.Saver": {
       "commandName": "Project",
-      "commandLineArgs": "--remote Test\r\n--url https://webdav.yandex.ru\r\n--user al.shibalkin@ya.ru\r\n--pass kqvlqoonrtcybwtq C:\\Users\\shiba\\OneDrive\\Документы\\Test\r\n"
+      "commandLineArgs": "--remote Test\r\n--url https://webdav.yandex.ru\r\n--user al.shibalkin@ya.ru\r\n--overwrite\r\n--pass kqvlqoonrtcybwtq C:\\Users\\shiba\\OneDrive\\Документы\\Test\r\n\r\n"
     }
   }
 }
